@@ -4,13 +4,13 @@ This document describes how to install and operate MoniCA.
 
 # Downloading #
 
-The latest development version of MoniCA can be downloaded directly from the google code repository using subversion.
+The latest development version of MoniCA can be downloaded directly from github.
 
 ```
-svn checkout http://open-monica.googlecode.com/svn/trunk/ open-monica-read-only
+git clone https://github.com/davidbrodrick/open-monica.git
 ```
 
-This will create a directory called `open-monica-read-only` which will contain the entire source code tree.
+This will create a directory called `open-monica` which will contain the entire source code tree.
 
 # Configuring #
 
